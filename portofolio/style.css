@@ -1,0 +1,113 @@
+:root, [data-theme="dark"] {
+    --pbg:       rgb(25, 22, 49);
+    --tc:       #0c0b0b;
+    --gbg:       rgb(21, 18, 41);
+    --dbg:      #33383d;
+    --span:    #ced4e7;
+    --pc:   #b1aace; 
+    
+}
+
+[data-theme="light"] {
+    --pbg:      #9fa1a3;
+    --tc:           #1e1e1e; 
+    --gbg:      #55595e;
+    --dbg:       #fff;
+    --span:     #232d4b;
+    --pc:    #000000;
+}
+*{
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+body{
+    font-size: larger;
+}
+.cv{
+    display: grid;
+    grid-template-columns: 30% 70%;
+    min-height: 100vh;
+}
+#theme-toggle{
+    position: fixed;
+    top: 12px;
+    left: 12px;
+    height: 25px;
+    width: 60px;
+}
+img{
+    width: 260px;
+    height: 260px;
+    border-radius: 50%;
+    margin-bottom: 25px;
+
+}
+.gauche ul{
+    list-style: none;
+}
+h1{
+    margin-bottom: 10px;
+    font-family: 'Gill Sans', 'Gill Sans MT', Calibri, 'Trebuchet MS', sans-serif;
+}
+
+.transparent{
+    color:var(--tc);
+    text-align: center;
+    margin: 10px;
+    font-weight: bolder;
+    font-size: x-large;
+}
+.gauche{
+    background-color: var(--gbg);
+    color:var(--pc);
+    padding: 30px;
+    display: flex;
+    flex-direction: column;
+    text-align: center;
+    align-items: center;
+    font-size: x-large;
+}
+.droite{
+    background-color: var(--dbg);
+    padding: 40px;
+    color: var(--pc);
+    font-size: larger;
+}
+.exp{
+    margin-left: 50px;
+}
+section{
+    margin-bottom: 10px;
+}
+span{
+    font-weight: bold;
+    color: var(--span);
+    border-bottom: 2px solid var(--span);
+}
+@media(max-width:900px) {
+    body{
+        font-size: medium;
+    }
+    .cv{
+    display: grid;
+    grid-template-columns: 1fr;
+    color: var(--pc);
+    font-family: 'Gill Sans', 'Gill Sans MT', Calibri, 'Trebuchet MS', sans-serif;
+    }
+    .gauche{
+        background-color: var(--pbg);
+        color: var(--pc);
+        
+    }
+    .transparent{
+    color:var(--tc);
+    font-style: italic;
+    }
+    .droite{
+    background-color: var(--pbg);
+    }
+
+    
+}
